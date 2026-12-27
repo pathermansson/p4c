@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:12:11+00:00",
+ "generated": "2026-12-27T11:21:20+00:00",
  "currency": "SEK",
  "price_area": "SE3",
  "months": [
@@ -83,19 +83,31 @@
   },
   {
    "month": "2026-12",
-   "sessions": 5,
-   "kwh": 193.66,
-   "spot": 186.47,
-   "markup": 34.67,
-   "grid": 13.56,
-   "tax": 69.72,
-   "vat": 76.1,
-   "total": 380.51,
-   "avg_sek_per_kwh": 1.965,
+   "sessions": 6,
+   "kwh": 254.21,
+   "spot": 198.56,
+   "markup": 45.5,
+   "grid": 17.79,
+   "tax": 91.52,
+   "vat": 88.34,
+   "total": 441.72,
+   "avg_sek_per_kwh": 1.738,
    "unpriced_kwh": 0.0
   }
  ],
  "sessions": [
+  {
+   "start": "2026-12-25T15:44+01:00",
+   "end": "2026-12-26T12:46+01:00",
+   "spot": 12.095,
+   "markup": 10.839,
+   "grid": 4.239,
+   "tax": 21.799,
+   "vat": 12.243,
+   "kwh": 60.553,
+   "unpriced_kwh": 0.0,
+   "total": 61.214
+  },
   {
    "start": "2026-12-18T22:11+01:00",
    "end": "2026-12-19T10:51+01:00",
